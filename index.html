@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arabiyyah MTs – Belajar Bahasa Arab Seru</title>
+<meta name="description" content="Materi & game Bahasa Arab untuk MTs kelas 7, 8, 9: mufradat, qawaid, huruf hijaiyah, kuis dan permainan seru.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Sora:wght@400;500;600;700&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1230;--bg2:#171e4a;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.14);--tx:#f3f4ff;--mu:#a9b0d9;--gold:#ffc83d;--mint:#3ee0a0;--coral:#ff6f61;--sky:#5cc8ff;--vio:#a58bff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Fredoka,system-ui,sans-serif;color:var(--tx);background:radial-gradient(900px 500px at 85% -5%,#3a2a8c66,transparent),radial-gradient(700px 500px at -5% 30%,#0f7d8a55,transparent),var(--bg);min-height:100vh;line-height:1.5}
+.ar{font-family:Amiri,'Traditional Arabic',serif;direction:rtl;line-height:1.7}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:6px;align-items:center;padding:10px 4vw;background:#0d1230cc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav b{font-size:1.15rem;margin-right:auto}
+nav a{color:var(--mu);text-decoration:none;padding:6px 12px;border-radius:99px;font-weight:500}
+nav a:hover{color:var(--tx);background:var(--card)}
+.xp{background:linear-gradient(90deg,var(--gold),#ff9d3d);color:#2a1b00;padding:6px 14px;border-radius:99px;font-weight:700;font-size:.9rem;white-space:nowrap}
+section{padding:56px 4vw;max-width:1180px;margin:auto}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:6px}
+.sub{color:var(--mu);margin-bottom:24px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:50px}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin-bottom:14px}
+.hero p{color:var(--mu);font-size:1.1rem;max-width:46ch;margin-bottom:22px}
+.big{font-size:clamp(7rem,20vw,13rem);text-align:center;line-height:1;background:linear-gradient(160deg,var(--gold),var(--coral) 55%,var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 12px 40px #ffc83d44);animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px) rotate(-2deg)}}
+.btn{border:0;cursor:pointer;font:inherit;font-weight:600;padding:12px 24px;border-radius:16px;color:#1b1400;background:var(--gold);box-shadow:0 5px 0 #b98a00;transition:.1s;text-decoration:none;display:inline-block}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b98a00}
+.btn.g{background:var(--card);color:var(--tx);box-shadow:0 5px 0 #0003;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;backdrop-filter:blur(8px)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--tx);font:inherit;padding:8px 16px;border-radius:99px;cursor:pointer}
+.tab.on{background:var(--sky);color:#00263a;border-color:var(--sky);font-weight:600}
+.w{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.w .ar{font-size:2rem;color:var(--gold)}
+.w small{color:var(--mu);font-size:.95rem}
+.sp{border:0;background:var(--mint);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:1.1rem;flex:none}
+.letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:10px}
+.L{cursor:pointer;text-align:center;padding:10px 4px;border-radius:18px;background:var(--card);border:1px solid var(--line);font:inherit;color:var(--tx)}
+.L:hover{border-color:var(--gold)}
+.L .ar{font-size:2.4rem;color:var(--gold);display:block}
+.L small{color:var(--mu)}
+.chip{display:inline-block;font-size:.75rem;padding:2px 10px;border-radius:99px;background:var(--vio);color:#1a0b50;font-weight:700;margin-bottom:8px}
+.gr h3{margin-bottom:6px}.gr p{color:var(--mu);font-size:.95rem}
+.gr .ex{margin-top:10px;padding:10px 12px;background:#0006;border-radius:14px;font-size:1.5rem;color:var(--mint)}
+.gr .ex small{display:block;font:400 .85rem Fredoka;color:var(--mu);direction:ltr}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.gm{cursor:pointer;border:0;text-align:left;color:#fff;font:inherit;border-radius:26px;padding:22px;min-height:170px;position:relative;overflow:hidden;box-shadow:0 8px 0 #0004;transition:.15s}
+.gm:hover{transform:translateY(-5px) rotate(-.6deg)}
+.gm i{font-style:normal;font-size:3rem;display:block}
+.gm b{font-size:1.25rem;display:block;margin-top:6px}
+.gm span{font-size:.9rem;opacity:.9}
+.dlg{background:#0004;padding:14px;border-radius:16px;margin-bottom:10px}
+.dlg .ar{font-size:1.6rem}
+#stage{position:fixed;inset:0;z-index:50;background:#070a1fe8;backdrop-filter:blur(10px);display:none;padding:3vw;overflow:auto}
+#stage.on{display:block}
+.box{max-width:720px;margin:auto;background:linear-gradient(160deg,var(--bg2),var(--bg));border:1px solid var(--line);border-radius:30px;padding:24px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:10px}
+.bar{height:10px;background:#fff2;border-radius:9px;overflow:hidden;margin-bottom:18px}
+.bar div{height:100%;background:linear-gradient(90deg,var(--mint),var(--sky));width:0;transition:.3s}
+.q{font-size:1.4rem;text-align:center;margin:10px 0 18px}
+.q.ar{font-size:2.6rem;color:var(--gold)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.o{font:inherit;font-size:1.15rem;padding:16px 10px;border-radius:18px;border:2px solid var(--line);background:var(--card);color:var(--tx);cursor:pointer;transition:.12s}
+.o.ar{font-size:1.9rem}
+.o:hover:not(:disabled){border-color:var(--sky);transform:scale(1.03)}
+.o.ok{background:var(--mint);color:#00301d;border-color:var(--mint);animation:pop .3s}
+.o.no{background:var(--coral);color:#3a0600;border-color:var(--coral);animation:sk .3s}
+@keyframes pop{50%{transform:scale(1.1)}}@keyframes sk{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.tm{height:6px;background:var(--coral);border-radius:9px;margin-bottom:12px;transform-origin:left}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.c{aspect-ratio:1;perspective:600px;border:0;background:none;cursor:pointer;font:inherit}
+.c>div{position:absolute;inset:0;display:grid;place-items:center;border-radius:16px;backface-visibility:hidden;transition:.4s;font-size:1.3rem;padding:4px;text-align:center}
+.c{position:relative}
+.c .f{background:linear-gradient(135deg,var(--vio),var(--sky));font-size:2rem}
+.c .b{background:var(--card);border:2px solid var(--gold);transform:rotateY(180deg)}
+.c.up .f{transform:rotateY(180deg)}.c.up .b{transform:none}
+.c.done .b{background:var(--mint);color:#00301d;border-color:var(--mint)}
+.c .b.ar{font-size:1.8rem}
+.slot{min-height:70px;border:2px dashed var(--line);border-radius:18px;padding:10px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;direction:rtl;margin-bottom:14px;align-items:center}
+.tk{font:inherit;font-family:Amiri,serif;font-size:1.8rem;padding:4px 16px;border-radius:14px;border:0;background:var(--gold);color:#2a1b00;cursor:pointer;box-shadow:0 4px 0 #b98a00}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;direction:rtl;margin-bottom:16px}
+.res{text-align:center;padding:20px 0}
+.res h3{font-size:2rem}.res .st{font-size:3rem;margin:10px}
+.fb{text-align:center;min-height:30px;margin:8px 0;font-weight:600}
+@media(max-width:760px){.hero{grid-template-columns:1fr}nav a{display:none}nav a.k{display:inline}.big{font-size:8rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+footer{text-align:center;color:var(--mu);padding:30px;border-top:1px solid var(--line)}
+
+:root{--bg:#04050d;--bg2:#0b1030;--card:rgba(255,255,255,.06);--line:rgba(125,249,255,.18);--tx:#eef6ff;--mu:#8fa3c8;--gold:#5df2ff;--mint:#7dffb2;--coral:#ff4d8d;--sky:#7aa2ff;--vio:#b48cff}
+body{font-family:Sora,system-ui,sans-serif;background:#04050d}
+#bg{position:fixed;inset:0;z-index:-2;width:100%;height:100%}
+.aur{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(520px 380px at var(--mx,70%) var(--my,10%),#00f0ff1c,transparent 70%),radial-gradient(700px 500px at 5% 90%,#8b5cf633,transparent 70%),radial-gradient(600px 400px at 100% 60%,#ff4d8d1f,transparent 70%)}
+h2,nav b,.xp,.lb{font-family:Orbitron,Sora,sans-serif}
+h2{background:linear-gradient(90deg,#fff,var(--gold) 60%,var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{background:#04050dcc;border-bottom:1px solid var(--line)}
+.xp{background:linear-gradient(90deg,#5df2ff,#b48cff);color:#02101a;font-size:.8rem}
+.hero h1{font-weight:700;letter-spacing:-.02em}
+.big{position:relative;filter:drop-shadow(0 0 40px #5df2ff66)}
+.big::before,.big::after{content:"";position:absolute;inset:6%;border-radius:50%;border:1px dashed #5df2ff55;animation:sp 24s linear infinite}
+.big::after{inset:-4%;border-color:#b48cff44;animation-duration:36s;animation-direction:reverse}
+@keyframes sp{to{transform:rotate(360deg)}}
+.btn{background:linear-gradient(90deg,#5df2ff,#b48cff);color:#02101a;box-shadow:0 0 26px #5df2ff55,0 4px 0 #2b4ea8}
+.btn:active{box-shadow:0 0 10px #5df2ff55}
+.btn.g{background:#ffffff0d;color:var(--tx);box-shadow:none;border:1px solid #ffffff2a}
+.card,.gm,.L{transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s,border-color .2s}
+.card{background:linear-gradient(145deg,#ffffff12,#ffffff04);box-shadow:inset 0 1px #ffffff22,0 24px 40px -24px #000}
+.card:hover{border-color:var(--gold)}
+.gm{background:linear-gradient(160deg,#ffffff0d,#0000),#070b22;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);box-shadow:0 0 34px -12px var(--c);min-height:190px}
+.gm:hover{transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-4px);box-shadow:0 0 44px -6px var(--c)}
+.gm::after{content:"";position:absolute;inset:auto -30% -70% -30%;height:80%;background:radial-gradient(var(--c),transparent 65%);opacity:.3;pointer-events:none}
+.gm i{filter:drop-shadow(0 0 14px var(--c))}
+.tg{font-style:normal;font-size:.72rem;padding:2px 10px;border-radius:99px;background:#ffffff1a;margin:8px 6px 0 0;display:inline-block}
+.tab.on,.chip{background:var(--gold);color:#02101a;border-color:var(--gold)}
+.q.ar,.w .ar,.L .ar{text-shadow:0 0 20px #5df2ff77}
+.box{background:linear-gradient(160deg,#0c1236f2,#050716f2);border:1px solid #5df2ff33;box-shadow:0 0 90px -20px #00f0ff66}
+.o:hover:not(:disabled){border-color:var(--gold);box-shadow:0 0 20px #5df2ff55}
+.tk{background:linear-gradient(135deg,#5df2ff,#8b5cf6);color:#02101a;box-shadow:0 0 16px #5df2ff55}
+.c .f{background:conic-gradient(from 90deg,#5df2ff,#b48cff,#ff4d8d,#5df2ff)}
+.lv{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.lb{padding:16px 0;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--tx);cursor:pointer;font-size:1.2rem}
+.lb small{display:block;font:.68rem Sora;color:var(--mu);min-height:1em}
+.lb:disabled{opacity:.35;cursor:not-allowed}.lb.dn{border-color:var(--mint);box-shadow:0 0 16px #7dffb244}
+.lb:not(:disabled):hover{border-color:var(--gold);box-shadow:0 0 20px #5df2ff66}
+.kb{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;direction:rtl}
+.kb button{font:1.6rem Amiri,serif;padding:6px 0;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--tx);cursor:pointer}
+.kb button:active{background:var(--gold);color:#000}
+.fall{position:relative;height:340px;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#0006}
+.fw{position:absolute;top:-50px;padding:8px 14px;border:0;border-radius:12px;background:linear-gradient(135deg,#5df2ff,#7aa2ff);color:#02101a;font:600 1.05rem Sora;cursor:pointer;box-shadow:0 0 18px #5df2ff88}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pr>div{display:grid;gap:10px;align-content:start}
+@media(max-width:760px){.kb{grid-template-columns:repeat(7,1fr)}.lv{grid-template-columns:repeat(5,1fr);gap:6px}}
+</style></head><body>
+<canvas id="bg"></canvas><div class="aur"></div>
+<nav><b>🌙 Arabiyyah MTs</b><a href="#materi" class="k">Materi</a><a href="#nahwu">Tata Bahasa</a><a href="#game" class="k">Game</a><span class="xp" id="xp"></span></nav>
+
+<section class="hero">
+ <div><h1>Taklukkan Bahasa Arab di dunia masa depan.</h1>
+ <p>Jelajahi 50+ materi MTs kelas 7–9, lalu uji kemampuan Mendengar, Berbicara, Menulis, dan Membaca lewat 20 game dengan 10 tingkat kesulitan.</p>
+ <a class="btn" href="#game">Main sekarang</a> <a class="btn g" href="#materi">Lihat materi</a><div style="margin-top:22px"><span class="tg">52 materi</span><span class="tg">20 game</span><span class="tg">10 level</span></div></div>
+ <div class="big ar" aria-hidden="true">عربي</div>
+</section>
+
+<section id="materi"><h2>Mufradat: 30 Tema Kosakata</h2><p class="sub">Ketuk 🔊 untuk mendengar pengucapan.</p>
+<div class="tabs" id="tabs"></div><div class="grid" id="vocab"></div></section>
+
+<section><h2>Huruf Hijaiyah</h2><p class="sub">28 huruf. Ketuk untuk mendengar.</p><div class="letters" id="letters"></div></section>
+
+<section><h2>Hiwar (Percakapan)</h2><p class="sub">Contoh percakapan perkenalan.</p><div id="dlg" class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))"></div></section>
+
+<section id="nahwu"><h2>Qawaid: 20 Materi Tata Bahasa</h2><p class="sub">Ringkasan per kelas.</p><div class="tabs" id="gtabs"></div><div class="grid" id="gram" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr))"></div></section>
+
+<section id="game"><h2>Arena Game</h2><p class="sub">Mendengar 🎧 • Berbicara 🎤 • Menulis ✍️ • Membaca 📖. Lulus ≥60% untuk membuka level berikutnya.</p><div class="games" id="games"></div></section>
+<footer>Dibuat untuk siswa MTs 🌙 • Data tersimpan di perangkatmu</footer>
+
+<div id="stage"><div class="box"><div class="top"><b id="gt"></b><button class="btn g" onclick="closeG()">✕ Tutup</button></div><div class="bar"><div id="pb"></div></div><div id="body"></div></div></div>
+
+<script>
+const V={
+"Perkenalan":[["اِسْمِي","namaku"],["مَا اسْمُكَ؟","siapa namamu?"],["كَيْفَ حَالُكَ؟","apa kabarmu?"],["أَنَا بِخَيْرٍ","aku baik-baik saja"],["صَبَاحُ الْخَيْرِ","selamat pagi"],["مَسَاءُ الْخَيْرِ","selamat sore"],["شُكْرًا","terima kasih"],["مَعَ السَّلَامَةِ","sampai jumpa"]],
+"Sekolah":[["مَدْرَسَة","sekolah"],["فَصْل","kelas"],["مُدَرِّس","guru"],["طَالِب","siswa"],["كِتَاب","buku"],["قَلَم","pena"],["سَبُّورَة","papan tulis"],["مَكْتَبَة","perpustakaan"],["مَكْتَب","meja"],["كُرْسِيّ","kursi"]],
+"Keluarga":[["أَب","ayah"],["أُمّ","ibu"],["أَخ","saudara laki-laki"],["أُخْت","saudara perempuan"],["جَدّ","kakek"],["جَدَّة","nenek"],["عَمّ","paman"],["اِبْن","anak laki-laki"]],
+"Rumah":[["بَيْت","rumah"],["غُرْفَة","kamar"],["مَطْبَخ","dapur"],["حَمَّام","kamar mandi"],["حَدِيقَة","taman"],["نَافِذَة","jendela"],["بَاب","pintu"],["سَرِير","tempat tidur"]],
+"Makanan":[["خُبْز","roti"],["مَاء","air"],["حَلِيب","susu"],["أَرُزّ","nasi"],["لَحْم","daging"],["سَمَك","ikan"],["تُفَّاح","apel"],["مَوْز","pisang"]],
+"Profesi":[["طَبِيب","dokter"],["مُهَنْدِس","insinyur"],["شُرْطِيّ","polisi"],["تَاجِر","pedagang"],["فَلَّاح","petani"],["سَائِق","sopir"],["طَبَّاخ","koki"],["مُمَرِّضَة","perawat"]],
+"Angka":[["وَاحِد","1"],["اِثْنَان","2"],["ثَلَاثَة","3"],["أَرْبَعَة","4"],["خَمْسَة","5"],["سِتَّة","6"],["سَبْعَة","7"],["ثَمَانِيَة","8"],["تِسْعَة","9"],["عَشَرَة","10"]],
+"Hewan":[["قطة","kucing"],["كلب","anjing"],["حصان","kuda"],["بقرة","sapi"],["دجاجة","ayam"],["فيل","gajah"]],
+"Warna":[["أحمر","merah"],["أزرق","biru"],["أخضر","hijau"],["أصفر","kuning"],["أبيض","putih"],["أسود","hitam"]],
+"Tubuh":[["رأس","kepala"],["عين","mata"],["أذن","telinga"],["يد","tangan"],["رجل","kaki"],["فم","mulut"]],
+"Pakaian":[["قميص","kemeja"],["بنطلون","celana"],["حذاء","sepatu"],["قبعة","topi"],["جلباب","gamis"],["حجاب","jilbab"]],
+"Cuaca":[["شمس","matahari"],["مطر","hujan"],["ريح","angin"],["سحاب","awan"],["حار","panas"],["بارد","dingin"]],
+"Hari":[["السبت","Sabtu"],["الأحد","Ahad (Minggu)"],["الاثنين","Senin"],["الثلاثاء","Selasa"],["الأربعاء","Rabu"],["الخميس","Kamis"],["الجمعة","Jumat"]],
+"Transportasi":[["سيارة","mobil"],["حافلة","bus"],["قطار","kereta"],["طائرة","pesawat"],["دراجة","sepeda"],["سفينة","kapal"]],
+"Tempat":[["مسجد","masjid"],["سوق","pasar"],["مستشفى","rumah sakit"],["مطار","bandara"],["ملعب","lapangan"],["مصرف","bank"]],
+"Alam":[["جبل","gunung"],["بحر","laut"],["نهر","sungai"],["شجرة","pohon"],["قمر","bulan"],["نجم","bintang"]],
+"Buah":[["برتقال","jeruk"],["عنب","anggur"],["مانجو","mangga"],["بطيخ","semangka"],["فراولة","stroberi"]],
+"Sayur":[["جزر","wortel"],["بصل","bawang"],["طماطم","tomat"],["بطاطس","kentang"],["خيار","mentimun"]],
+"Hobi":[["قراءة","membaca"],["كتابة","menulis"],["رسم","menggambar"],["سباحة","berenang"],["طبخ","memasak"],["سفر","bepergian"]],
+"Olahraga":[["كرة القدم","sepak bola"],["كرة السلة","bola basket"],["تنس","tenis"],["جري","berlari"],["رماية","memanah"]],
+"Ibadah":[["صلاة","salat"],["صيام","puasa"],["زكاة","zakat"],["حج","haji"],["وضوء","wudu"],["قرآن","Al-Qur'an"]],
+"Kata Kerja":[["ذهب","pergi"],["جلس","duduk"],["أكل","makan"],["شرب","minum"],["كتب","menulis"],["فتح","membuka"]],
+"Kata Sifat":[["كبير","besar"],["صغير","kecil"],["جميل","indah"],["طويل","panjang/tinggi"],["سريع","cepat"],["نظيف","bersih"]],
+"Kata Tanya":[["من","siapa"],["ماذا","apa"],["أين","di mana"],["متى","kapan"],["لماذا","mengapa"],["كيف","bagaimana"]],
+"Kata Depan":[["في","di"],["إلى","ke"],["على","di atas"],["مع","bersama"],["عن","tentang"],["بين","antara"]],
+"Perasaan":[["سعيد","bahagia"],["حزين","sedih"],["غاضب","marah"],["خائف","takut"],["متعب","lelah"],["جائع","lapar"]],
+"Teknologi":[["حاسوب","komputer"],["هاتف","telepon"],["إنترنت","internet"],["شاشة","layar"],["كاميرا","kamera"]],
+"Kota":[["شارع","jalan"],["جسر","jembatan"],["مدينة","kota"],["قرية","desa"],["ميدان","alun-alun"]],
+"Lawan Kata":[["ليل","malam"],["نهار","siang"],["قريب","dekat"],["بعيد","jauh"],["جديد","baru"],["قديم","lama"]],
+"Alat Tulis":[["مسطرة","penggaris"],["ممحاة","penghapus"],["دفتر","buku tulis"],["حقيبة","tas"],["مقص","gunting"]]};
+const FULL=Object.values(V).flat();let ALL=FULL;
+const LET="ا alif|ب ba|ت ta|ث tsa|ج jim|ح ha|خ kho|د dal|ذ dzal|ر ra|ز zay|س sin|ش syin|ص shod|ض dhod|ط tho|ظ zho|ع ain|غ ghain|ف fa|ق qof|ك kaf|ل lam|م mim|ن nun|ه ha|و wawu|ي ya".split("|");
+const G={7:[["Isim, Fi'il, Harf","Tiga jenis kata: isim (kata benda), fi'il (kata kerja), harf (kata tugas).","كِتَابٌ – كَتَبَ – فِي","buku – menulis – di"],["Dhamir (kata ganti)","هُوَ dia (lk), هِيَ dia (pr), أَنْتَ kamu (lk), أَنْتِ kamu (pr), أَنَا aku, نَحْنُ kami, هُمْ mereka.","أَنَا طَالِبٌ","Aku seorang siswa"],["Mudzakkar & Mu'annats","Laki-laki vs perempuan. Mu'annats biasanya berakhiran ta marbuthah (ة).","طَالِبٌ ← طَالِبَةٌ","siswa → siswi"],["Isim Isyarah","هَذَا (ini, mudzakkar), هَذِهِ (ini, mu'annats), ذَلِكَ (itu).","هَذِهِ مَدْرَسَةٌ","Ini sebuah sekolah"],["Huruf Jar","مِنْ (dari), إِلَى (ke), فِي (di), عَلَى (di atas) membuat isim sesudahnya majrur.","ذَهَبْتُ إِلَى الْمَدْرَسَةِ","Aku pergi ke sekolah"],["Ma'rifah & Nakirah","Isim dengan ال adalah ma'rifah (tertentu); tanpa ال adalah nakirah (umum).","كِتَابٌ ← الْكِتَابُ","sebuah buku → buku itu"],["Istifham (Tanya)","مَنْ siapa, مَاذَا apa, أَيْنَ di mana, مَتَى kapan, كَيْفَ bagaimana.","أَيْنَ الْمَكْتَبَةُ؟","Di mana perpustakaan?"],["Dhamir Muttashil","Kata ganti bersambung: كِتَابِي (-ku), كِتَابُكَ (-mu), كِتَابُهُ (-nya).","بَيْتِي جَمِيلٌ","Rumahku indah"]],
+8:[["Jumlah Ismiyyah","Kalimat nominal = mubtada' + khabar, keduanya marfu'.","الْوَلَدُ مُجْتَهِدٌ","Anak itu rajin"],["Fi'il Madhi & Mudhari'","Madhi = lampau, mudhari' = sedang/akan, diawali أ ن ي ت.","كَتَبَ – يَكْتُبُ","telah menulis – menulis"],["Fi'il Amr","Kata perintah, dibentuk dari mudhari' dengan menghilangkan huruf awal.","اُكْتُبْ","Tulislah!"],["Idhafah","Gabungan mudhaf + mudhaf ilaih. Mudhaf tanpa tanwin, mudhaf ilaih majrur.","كِتَابُ الطَّالِبِ","buku si siswa"],["Isim Maushul","الَّذِي (yang, lk), الَّتِي (yang, pr) menghubungkan kalimat penjelas.","الطَّالِبُ الَّذِي يَقْرَأُ","Siswa yang membaca"],["Nafi (Peniadaan)","لَا untuk mudhari', مَا untuk madhi, لَمْ + mudhari' majzum.","لَمْ أَذْهَبْ","Aku tidak pergi"]],
+9:[["Jamak","Salim mudzakkar (-ūna/-īna), salim mu'annats (-ātun), taksir (tak beraturan).","مُدَرِّسُونَ – مُدَرِّسَاتٌ – كُتُبٌ","guru-guru (lk) – guru-guru (pr) – buku-buku"],["Kana wa Akhawatuha","Kana me-rafa' mubtada' (isimnya) dan men-nashab khabar.","كَانَ الطَّقْسُ جَمِيلًا","Cuaca dulu indah"],["Inna wa Akhawatuha","Inna me-nashab mubtada' (isimnya) dan me-rafa' khabar.","إِنَّ اللهَ غَفُورٌ","Sungguh Allah Maha Pengampun"],["Na'at & Man'ut","Sifat mengikuti yang disifati: jenis, bilangan, i'rab, ma'rifah/nakirah.","طَالِبَةٌ مُجْتَهِدَةٌ","siswi yang rajin"],["Fa'il & Maf'ul Bih","Fa'il (pelaku) marfu', maf'ul bih (objek) manshub.","كَتَبَ الطَّالِبُ الدَّرْسَ","Siswa menulis pelajaran"],["Hal (Keterangan Keadaan)","Isim manshub yang menjelaskan keadaan pelaku saat kerja terjadi.","جَاءَ الْوَلَدُ مُسْرِعًا","Anak itu datang dengan tergesa"]]};
+const D=[["اَلسَّلَامُ عَلَيْكُمْ","Wa'alaikumussalam"],["مَا اسْمُكَ؟","Siapa namamu?"],["اِسْمِي أَحْمَدُ. وَأَنْتَ؟","Namaku Ahmad. Dan kamu?"],["اِسْمِي فَاطِمَةُ. تَشَرَّفْنَا","Namaku Fatimah. Senang bertemu"]];
+const SENT=[[["أَنَا","طَالِبٌ","فِي","الْمَدْرَسَةِ"],"Aku siswa di sekolah"],[["ذَهَبَ","الْوَلَدُ","إِلَى","الْمَسْجِدِ"],"Anak itu pergi ke masjid"],[["الْمُدَرِّسُ","يَقْرَأُ","الْكِتَابَ"],"Guru membaca buku"],[["هَذِهِ","حَدِيقَةٌ","جَمِيلَةٌ"],"Ini taman yang indah"],[["أَبِي","يَعْمَلُ","فِي","الْمَكْتَبِ"],"Ayahku bekerja di kantor"],[["نَحْنُ","نُحِبُّ","اللُّغَةَ","الْعَرَبِيَّةَ"],"Kami cinta bahasa Arab"]];
+const FILL=[["الْبِنْتُ ___ (pintar, mu'annats)","مُجْتَهِدَةٌ","مُجْتَهِدٌ","مُجْتَهِدُونَ"],["___ كِتَابٌ (ini, mudzakkar)","هَذَا","هَذِهِ","أُولَئِكَ"],["أَنَا ___ الْقُرْآنَ (membaca)","أَقْرَأُ","قَرَأَ","اِقْرَأْ"],["___ الْمَاءَ يَا أَخِي (minumlah!)","اِشْرَبْ","يَشْرَبُ","شَرِبَ"],["كِتَابُ ___ (milik guru)","الْمُدَرِّسِ","الْمُدَرِّسُ","الْمُدَرِّسَ"],["هُمْ ___ (guru lk, jamak salim)","مُدَرِّسُونَ","مُدَرِّسَاتٌ","مُدَرِّسٌ"],["كَانَ الطَّقْسُ ___ (indah)","جَمِيلًا","جَمِيلٌ","جَمِيلِ"],["إِنَّ اللهَ ___ (Maha Pengampun)","غَفُورٌ","غَفُورًا","غَفُورِ"]];
+const $=s=>document.querySelector(s),S=a=>[...a].sort(()=>Math.random()-.5),isAr=t=>/[\u0600-\u06FF]/.test(t),strip=t=>t.replace(/[\u064B-\u0652\u0670]/g,"");
+function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang="ar-SA";u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+let xp=0;try{xp=+localStorage.getItem("axp")||0}catch(e){}
+function showXp(){$("#xp").textContent="⭐ Level "+(Math.floor(xp/150)+1)+" • "+xp+" XP"}
+function addXp(n){xp+=n;try{localStorage.setItem("axp",xp)}catch(e){}showXp()}showXp();
+// materi
+const tabs=$("#tabs");Object.keys(V).forEach((k,i)=>{const b=document.createElement("button");b.className="tab"+(i?"":" on");b.textContent=k;b.onclick=()=>{tabs.querySelectorAll(".tab").forEach(t=>t.classList.remove("on"));b.classList.add("on");vocab(k)};tabs.append(b)});
+function vocab(k){$("#vocab").innerHTML=V[k].map(([a,i])=>`<div class="card w"><div><div class="ar">${a}</div><small>${i}</small></div><button class="sp" aria-label="Dengar" onclick="say('${a}')">🔊</button></div>`).join("")}vocab("Sekolah");tabs.children[1].click();
+$("#letters").innerHTML=LET.map(l=>{const[a,n]=l.split(" ");return`<button class="L" onclick="say('${a}')"><span class="ar">${a}</span><small>${n}</small></button>`}).join("");
+$("#dlg").innerHTML=`<div class="card">`+D.map(([a,i])=>`<div class="dlg w"><div><div class="ar">${a}</div><small style="color:var(--mu)">${i}</small></div><button class="sp" onclick="say('${a}')">🔊</button></div>`).join("")+`</div>`;
+const gt=$("#gtabs");Object.keys(G).forEach((k,i)=>{const b=document.createElement("button");b.className="tab"+(i?"":" on");b.textContent="Kelas "+k;b.onclick=()=>{gt.querySelectorAll(".tab").forEach(t=>t.classList.remove("on"));b.classList.add("on");gram(k)};gt.append(b)});
+function gram(k){$("#gram").innerHTML=G[k].map(([t,d,e,m])=>`<div class="card gr"><span class="chip">Kelas ${k}</span><h3>${t}</h3><p>${d}</p><div class="ex ar">${e}<small>${m}</small></div></div>`).join("")}gram(7);
+// game engine
+const B=()=>$("#body"),prog=p=>$("#pb").style.width=p+"%";
+function openG(id){cur=id;$("#stage").classList.add("on");document.body.style.overflow="hidden";clearTimeout(window.T);$("#gt").textContent=GM[id].i+" "+GM[id].n;prog(0);const u=lv(id);B().innerHTML=`<p class="sub" style="text-align:center">${GM[id].d}<br>Pilih level. Lulus ≥60% untuk membuka level berikutnya.</p><div class="lv">${[...Array(10)].map((_,k)=>`<button class="lb ${k+1<u?"dn":""}" ${k+1>u?"disabled":""} onclick="LV=${k+1};start()">${k+1<=u?k+1:"🔒"}<small>${["Mudah","","","Sedang","","","Sulit","","","Master"][k]}</small></button>`).join("")}</div>`}
+function start(){ALL=FULL.slice(0,Math.min(FULL.length,18+LV*22));prog(0);GM[cur].run()}
+function closeG(){renderG();$("#stage").classList.remove("on");document.body.style.overflow="";clearTimeout(window.T);speechSynthesis&&speechSynthesis.cancel()}
+function done(sc,max){prog(100);const p=sc/max,g=Math.round(sc*10*(1+LV/5));addXp(g);if(p>=.6&&LV==lv(cur)&&LV<10){PR[cur]=LV+1;try{localStorage.setItem("apr",JSON.stringify(PR))}catch(e){}}B().innerHTML=`<div class="res"><div class="st">${p>.8?"⭐⭐⭐":p>.5?"⭐⭐":"⭐"}</div><h3>${p>=.6?"Level "+LV+" lulus!":"Belum lulus, coba lagi!"}</h3><p style="color:var(--mu);margin:8px 0 20px">Skor ${sc}/${max} • +${g} XP</p><button class="btn" onclick="start()">Ulangi</button> ${p>=.6&&LV<10?'<button class="btn" onclick="LV++;start()">Level '+(LV+1)+' ▶</button>':""} <button class="btn g" onclick="openG(cur)">Pilih level</button> <button class="btn g" onclick="closeG()">Tutup</button></div>`;if(p>.8)burst($(".st"));tone(p>=.6?880:200)}
+let cur="",LV=1,PR={};try{PR=JSON.parse(localStorage.getItem("apr"))||{}}catch(e){}
+const lv=id=>PR[id]||1,wr=()=>LV<4?1:LV<7?2:3,nz=strip,KB=[..."ابتثجحخدذرزسشصضطظعغفقكلمنهويةى"];
+const tone=f=>{try{const c=tone.c||(tone.c=new AudioContext),o=c.createOscillator(),g=c.createGain();o.frequency.value=f;o.type="triangle";g.gain.value=.05;o.connect(g);g.connect(c.destination);o.start();g.gain.exponentialRampToValueAtTime(.001,c.currentTime+.25);o.stop(c.currentTime+.25)}catch(e){}};
+function burst(el){if(!el)return;const r=el.getBoundingClientRect();for(let i=0;i<16;i++){const e=document.createElement("i");e.textContent=["✨","⭐","💫"][i%3];e.style.cssText=`position:fixed;left:${r.left+r.width/2}px;top:${r.top}px;z-index:99;pointer-events:none`;document.body.append(e);e.animate([{transform:"none",opacity:1},{transform:`translate(${(Math.random()-.5)*260}px,${-60-Math.random()*160}px) scale(.4)`,opacity:0}],1000).onfinish=()=>e.remove()}}
+const kb=()=>`<div class="kb">${KB.map(k=>`<button>${k}</button>`).join("")}</div>`,kbind=f=>B().querySelectorAll(".kb button").forEach(b=>b.onclick=()=>f(b.textContent));
+const PW=()=>ALL.filter(x=>{const l=strip(x[0]);return /^[ابتثجحخدذرزسشصضطظعغفقكلمنهويةى]+$/.test(l)&&l.length>=3&&l.length<=4+(LV/1.5|0)});
+const sp=t=>`<button class="sp" style="width:64px;height:64px;font-size:1.6rem" onclick="say('${t}')">🔊</button>`;
+function typer(n,hear){const q=S(PW()).slice(0,n);n=q.length;let i=0,sc=0;const go=()=>{if(i>=n)return done(sc,n);prog(i/n*100);const p=q[i];let a="";const dr=()=>{B().innerHTML=`<div class="q">${hear?"Tulis yang kamu dengar<br>"+sp(p[0]):"Tulis dalam bahasa Arab:<br><b>"+p[1]+"</b>"}</div><div class="slot"><span class="ar" style="font-size:2.4rem">${a}</span></div>`+kb()+`<div class="fb" id="fb"></div><div style="text-align:center;margin-top:10px"><button class="btn g" id="bk">⌫</button> <button class="btn" id="ck">Periksa</button></div>`;kbind(k=>{a+=k;dr()});$("#bk").onclick=()=>{a=a.slice(0,-1);dr()};$("#ck").onclick=()=>{const ok=nz(a)==nz(p[0]);if(ok)sc++;tone(ok?700:160);$("#fb").textContent=ok?"✅ Benar!":"❌ "+p[0];$("#ck").disabled=true;say(p[0]);i++;window.T=setTimeout(go,1300)}};dr();if(hear)say(p[0])};go()}
+function rounds(n,make,sec){sec=sec>0?Math.max(2,sec+2-Math.ceil(LV/2)):sec<0?0:LV>3?Math.max(3,17-LV*1.4|0):0;let i=0,sc=0;const go=()=>{if(i>=n)return done(sc,n);prog(i/n*100);window.SCV=sc;const r=make(i);B().innerHTML=(sec?'<div class="tm" id="tm"></div>':"")+`<div class="q ${isAr(r.q)?"ar":""}">${r.q}</div><div class="opts">${r.o.map(o=>`<button class="o ${isAr(o)?"ar":""}">${o}</button>`).join("")}</div>`;if(r.say)say(r.say);let fin=false;const end=(ok,btn)=>{if(fin)return;fin=true;clearTimeout(window.T);tone(ok?700:160);if(ok)sc++;B().querySelectorAll(".o").forEach(b=>{b.disabled=true;if(b.textContent==r.a)b.classList.add("ok")});if(btn&&!ok)btn.classList.add("no");i++;window.T=setTimeout(go,900)};B().querySelectorAll(".o").forEach(b=>b.onclick=()=>end(b.textContent==r.a,b));if(sec){const t=$("#tm");t.style.transition=`transform ${sec}s linear`;requestAnimationFrame(()=>requestAnimationFrame(()=>t.style.transform="scaleX(0)"));window.T=setTimeout(()=>end(false),sec*1000)}};go()}
+function build(list,sep,n){let i=0,sc=0;const go=()=>{if(i>=n)return done(sc,n);prog(i/n*100);const[parts,clue]=list[i];let ans=[],pool=S(parts.map((x,k)=>({x,k})));const draw=()=>{B().innerHTML=`<div class="q">${clue}</div><div class="slot" id="sl">${ans.map(t=>`<button class="tk" data-k="${t.k}">${t.x}</button>`).join("")||'<span style="color:var(--mu);font:1rem Fredoka;direction:ltr">Ketuk potongan di bawah</span>'}</div><div class="pool">${pool.map(t=>`<button class="tk" data-k="${t.k}">${t.x}</button>`).join("")}</div><div class="fb" id="fb"></div><div style="text-align:center"><button class="btn" id="ck">Periksa</button></div>`;$("#sl").querySelectorAll(".tk").forEach(b=>b.onclick=()=>{const t=ans.find(a=>a.k==b.dataset.k);ans=ans.filter(a=>a!==t);pool.push(t);draw()});$(".pool").querySelectorAll(".tk").forEach(b=>b.onclick=()=>{const t=pool.find(a=>a.k==b.dataset.k);pool=pool.filter(a=>a!==t);ans.push(t);draw()});$("#ck").onclick=()=>{const ok=ans.map(t=>t.x).join(sep)==parts.join(sep);$("#fb").textContent=ok?"✅ Benar!":"❌ Jawaban: "+parts.join(sep);$("#fb").style.color=ok?"var(--mint)":"var(--coral)";$("#ck").disabled=true;if(ok)sc++;say(parts.join(" "));i++;window.T=setTimeout(go,1500)}};draw()};go()}
+const pickWrong=(p,n)=>S(ALL.filter(x=>x!==p)).slice(0,Math.min(n,wr()));
+const GM={
+quiz:{i:"🧠",n:"Kuis Kosakata",d:"10 soal Arab ↔ Indonesia",c:"#7c5cff",run(){const q=S(ALL).slice(0,10);rounds(10,i=>{const p=q[i],d=Math.random()<.5,a=d?p[1]:p[0];return{q:d?p[0]:p[1],a,o:S([a,...pickWrong(p,3).map(x=>d?x[1]:x[0])])}})}},
+kilat:{i:"⚡",n:"Benar atau Salah Kilat",d:"Jawab dalam 5 detik!",c:"#ff6f61",run(){rounds(12,()=>{const p=ALL[Math.random()*ALL.length|0],t=Math.random()<.5,m=t?p[1]:pickWrong(p,1)[0][1];return{q:`<span class="ar" style="font-size:2.6rem;color:var(--gold)">${p[0]}</span><br>= ${m}`,a:t?"Benar ✅":"Salah ❌",o:["Benar ✅","Salah ❌"]}},5)}},
+dengar:{i:"🎧",n:"Dengar & Pilih",d:"Dengarkan, pilih artinya",c:"#18a0c4",run(){const q=S(ALL).slice(0,8);rounds(8,i=>{const p=q[i];return{q:'🔊 Dengarkan <br><button class="sp" style="width:60px;height:60px;font-size:1.6rem" onclick="say(\''+p[0]+'\')">▶</button>',say:p[0],a:p[1],o:S([p[1],...pickWrong(p,3).map(x=>x[1])])}})}},
+isi:{i:"✏️",n:"Isi Titik Tata Bahasa",d:"Lengkapi kalimat dengan benar",c:"#e8a317",run(){const q=S(FILL).slice(0,6);rounds(6,i=>{const[s,a,...w]=q[i];return{q:s,a,o:S([a,...w])}})}},
+susun:{i:"🧩",n:"Susun Kalimat",d:"Urutkan kata jadi kalimat",c:"#2fb87c",run(){build(S(SENT).slice(0,5),"  ",5)}},
+acak:{i:"🔤",n:"Tebak Huruf Acak",d:"Susun huruf jadi kata",c:"#d6489a",run(){const L=S(ALL.filter(x=>!/\s/.test(x[0])&&strip(x[0]).length>1+LV/3&&strip(x[0]).length<4+LV/1.7)).slice(0,6).map(x=>[[...strip(x[0])],"Arti: "+x[1]]);build(L,"",6)}},
+memori:{i:"🃏",n:"Kartu Memori",d:"Cocokkan Arab dengan artinya",c:"#5c6bff",run(){const N=4+(LV>>1),p=S(ALL).slice(0,N),cs=S(p.flatMap((x,k)=>[{k,t:x[0]},{k,t:x[1]}]));let open=[],mv=0,ok=0,lock=false;B().innerHTML=`<div class="fb" id="mv">Langkah: 0</div><div class="mem">`+cs.map((c,j)=>`<button class="c" data-j="${j}"><div class="f">🌙</div><div class="b ${isAr(c.t)?"ar":""}">${c.t}</div></button>`).join("")+`</div>`;B().querySelectorAll(".c").forEach(b=>b.onclick=()=>{if(lock||b.classList.contains("up"))return;b.classList.add("up");open.push(b);if(isAr(cs[b.dataset.j].t))say(cs[b.dataset.j].t);if(open.length==2){mv++;$("#mv").textContent="Langkah: "+mv;const[x,y]=open;open=[];if(cs[x.dataset.j].k==cs[y.dataset.j].k){x.classList.add("done");y.classList.add("done");prog(++ok/N*100);if(ok==N)setTimeout(()=>done(Math.min(12,Math.max(3,12+N-mv)),12),700)}else{lock=true;setTimeout(()=>{x.classList.remove("up");y.classList.remove("up");lock=false},800)}}})}}
+};
+const EM=[["🐱","قطة"],["🐟","سمك"],["🍎","تفاح"],["📚","كتاب"],["🏠","بيت"],["🌙","قمر"],["☀️","شمس"],["🚗","سيارة"],["🌹","وردة"],["✏️","قلم"],["🥛","حليب"],["🕌","مسجد"],["🐘","فيل"],["🍌","موز"]];
+const RD=[["أَنَا أَحْمَدُ. أَنَا طَالِبٌ فِي الْمَدْرَسَةِ. أُحِبُّ الْقِرَاءَةَ.","أَحْمَدُ يُحِبُّ ...","الْقِرَاءَةَ","السِّبَاحَةَ","الطَّبْخَ"],["هَذَا بَيْتِي. فِيهِ غُرْفَةٌ وَمَطْبَخٌ وَحَدِيقَةٌ جَمِيلَةٌ.","فِي الْبَيْتِ ...","حَدِيقَةٌ","مَلْعَبٌ","مَسْبَحٌ"],["أَبِي طَبِيبٌ. يَعْمَلُ فِي الْمُسْتَشْفَى كُلَّ صَبَاحٍ.","مَاذَا يَعْمَلُ أَبِي؟","طَبِيبٌ","مُدَرِّسٌ","تَاجِرٌ"],["فِي الصَّبَاحِ أَشْرَبُ الْحَلِيبَ وَآكُلُ الْخُبْزَ ثُمَّ أَذْهَبُ إِلَى الْمَدْرَسَةِ.","مَاذَا أَشْرَبُ؟","الْحَلِيبَ","الْمَاءَ","الشَّايَ"]];
+Object.assign(GM,{
+tangkap:{i:"🌠",n:"Tangkap Kata",d:"Dengar kata, ketuk arti yang jatuh sebelum lolos",c:"#5df2ff",run(){const tot=10,T=S(ALL).slice(0,tot);let sc=0,ms=0,k=0;B().innerHTML=`<div class="q" id="tg"></div><div class="fall" id="fa"></div>`;const fa=$("#fa"),tg=$("#tg"),nx=()=>{fa.innerHTML="";if(k>=tot||ms>=3)return done(sc,tot);prog(k/tot*100);const c=T[k++];tg.innerHTML=`Tangkap arti: <span class="ar" style="color:var(--gold)">${c[0]}</span> ❤️${3-ms}`;say(c[0]);let en=false;const end=ok=>{if(en)return;en=true;ok?sc++:ms++;tone(ok?700:160);setTimeout(nx,250)};S([c,...pickWrong(c,2)]).forEach((w,j)=>{const e=document.createElement("button");e.className="fw";e.textContent=w[1];e.style.left=(4+j*32)+"%";fa.append(e);e.animate([{top:"-50px"},{top:"300px"}],{duration:Math.max(2500,8500-LV*600),fill:"forwards"}).onfinish=()=>w==c&&end(false);e.onclick=()=>end(w==c)})};nx()}},
+bicara:{i:"🎤",n:"Ucapkan!",d:"Dengar contoh lalu ucapkan kata Arab (mikrofon)",c:"#ff4d8d",run(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition,q=S(LV>5?ALL:ALL.filter(x=>strip(x[0]).length<7)).slice(0,6);let i=0,sc=0;const go=()=>{if(i>=6)return done(sc,6);prog(i/6*100);const p=q[i];B().innerHTML=`<div class="q ar">${p[0]}</div><div class="q" style="font-size:1rem;color:var(--mu)">${p[1]}</div><div class="fb" id="fb">${SR?"Tekan mikrofon lalu ucapkan":"Browser tanpa mikrofon: dengar, ucapkan, lalu nilai dirimu"}</div><div style="text-align:center"><button class="btn g" onclick="say('${p[0]}')">🔊 Contoh</button> ${SR?'<button class="btn" id="mc">🎤 Bicara</button>':'<button class="btn" id="y">Aku bisa ✅</button> <button class="btn g" id="n">Ulangi ❌</button>'}</div>`;const fin=ok=>{if(ok)sc++;i++;tone(ok?700:160);$("#fb").textContent=ok?"✅ Hebat!":"❌ Jawaban: "+p[0];setTimeout(go,1300)};if(SR)$("#mc").onclick=()=>{const r=new SR;r.lang="ar-SA";r.onresult=e=>{const t=strip(e.results[0][0].transcript),a=strip(p[0]);fin(t.includes(a)||(a.includes(t)&&t.length>1))};r.onerror=()=>$("#fb").textContent="Mikrofon tidak tersedia atau ditolak";r.start();$("#fb").textContent="🎙️ Mendengarkan..."};else{$("#y").onclick=()=>fin(true);$("#n").onclick=()=>fin(false)}};go()}},
+ketik:{i:"⌨️",n:"Tulis Arab",d:"Lihat artinya, ketik kata Arabnya",c:"#b48cff",run(){typer(6,false)}},
+dikte:{i:"👂",n:"Dikte Arab",d:"Dengar kata, tulis dengan huruf Arab",c:"#00e0b0",run(){typer(6,true)}},
+hang:{i:"🪢",n:"Tebak Huruf",d:"Tebak huruf kata rahasia sebelum nyawa habis",c:"#ffb020",run(){let i=0,sc=0;const q=S(PW()).slice(0,3),go=()=>{if(i>=q.length)return done(sc,q.length);prog(i/q.length*100);const w=[...strip(q[i][0])],g=new Set();let l=8-(LV>>1);const dr=()=>{const s=w.map(c=>g.has(c)?c:"_"),win=s.join("")==w.join(""),lose=l<=0;B().innerHTML=`<div class="q">Arti: ${q[i][1]}<br><span style="font-size:1rem">❤️ ${l}</span></div><div class="slot"><span class="ar" style="font-size:2.6rem;letter-spacing:.2em">${s.join(" ")}</span></div>`+(win||lose?`<div class="fb">${win?"✅ Benar!":"❌ "+w.join("")}</div>`:kb());if(win||lose){if(win)sc++;i++;say(q[i-1][0]);window.T=setTimeout(go,1500);return}kbind(k=>{if(g.has(k))return;g.add(k);if(!w.includes(k))l--;tone(w.includes(k)?600:150);dr()})};dr()};go()}},
+pasang:{i:"🔗",n:"Jodohkan Kata",d:"Pasangkan kata Arab dengan artinya",c:"#7aa2ff",run(){const n=Math.min(8,3+(LV>>1)),p=S(ALL).slice(0,n);let sel=null,ok=0,mv=0;const A=S(p.map((x,k)=>[x[0],k])),I=S(p.map((x,k)=>[x[1],k]));B().innerHTML=`<div class="pr"><div>${A.map(a=>`<button class="o ar" data-s="a" data-k="${a[1]}">${a[0]}</button>`).join("")}</div><div>${I.map(a=>`<button class="o" data-s="i" data-k="${a[1]}">${a[0]}</button>`).join("")}</div></div>`;B().querySelectorAll(".o").forEach(b=>b.onclick=()=>{if(b.disabled)return;if(!sel||sel.dataset.s==b.dataset.s){sel&&sel.classList.remove("ok");sel=b;b.classList.add("ok");if(b.dataset.s=="a")say(b.textContent);return}mv++;if(sel.dataset.k==b.dataset.k){[sel,b].forEach(x=>{x.disabled=true;x.style.opacity=.35});tone(700);prog(++ok/n*100);if(ok==n)setTimeout(()=>done(Math.max(2,10-(mv-n)),10),500)}else{tone(160);b.classList.add("no");setTimeout(()=>b.classList.remove("no"),400);sel.classList.remove("ok")}sel=null})}},
+angka:{i:"🔢",n:"Urutan Angka",d:"Ketuk angka Arab secara berurutan",c:"#3ee0a0",run(){const n=Math.min(10,3+LV),d=LV>5,t=S(V["Angka"].slice(0,n)),o=V["Angka"].slice(0,n);if(d)o.reverse();let k=0,er=0;B().innerHTML=`<div class="q">Ketuk berurutan dari yang ${d?"terbesar":"terkecil"}</div><div class="opts" style="grid-template-columns:repeat(3,1fr)">${t.map(x=>`<button class="o ar">${x[0]}</button>`).join("")}</div>`;B().querySelectorAll(".o").forEach((b,j)=>b.onclick=()=>{if(b.disabled)return;if(t[j]==o[k]){b.classList.add("ok");b.disabled=true;say(t[j][0]);tone(700);prog(++k/n*100);if(k==n)setTimeout(()=>done(Math.max(2,10-er*2),10),500)}else{er++;b.classList.add("no");tone(160);setTimeout(()=>b.classList.remove("no"),400)}})}},
+boss:{i:"🐉",n:"Lawan Bos Naga",d:"Jawab benar untuk menyerang bos",c:"#ff4d8d",run(){const q=S(ALL).slice(0,10);rounds(10,i=>{const p=q[i],d=i%2,a=d?p[0]:p[1];return{q:`<div class="bar"><div style="width:${100-SCV*10}%;background:linear-gradient(90deg,#ff4d8d,#ff9d3d)"></div></div>🐉 ${d?p[1]:p[0]}`,a,o:S([a,...pickWrong(p,3).map(x=>d?x[0]:x[1])])}})}},
+beda:{i:"🕵️",n:"Si Paling Beda",d:"Temukan kata yang bukan satu kelompok",c:"#ff7a45",run(){const K=Object.keys(V);rounds(8,()=>{const a=S(K),m=S(V[a[0]]).slice(0,3),o=S(V[a[1]])[0];return{q:"Mana yang berbeda kelompok?",a:o[0],o:S([...m,o].map(x=>x[0]))}})}},
+simon:{i:"🔁",n:"Ulangi Suara",d:"Dengar urutan kata, ketuk dengan urutan sama",c:"#a0e000",run(){const p=S(ALL).slice(0,6),R=4+(LV>>1),sl=t=>new Promise(f=>setTimeout(f,t));let seq=[],k=0,r=0,lk=true;B().innerHTML=`<div class="q" id="sq"></div><div class="opts" style="grid-template-columns:repeat(3,1fr)">${p.map(x=>`<button class="o ar">${x[0]}</button>`).join("")}</div>`;const bs=[...B().querySelectorAll(".o")],q=$("#sq"),play=async()=>{seq.push(Math.random()*6|0);k=0;lk=true;q.textContent="👂 Dengarkan...";await sl(600);for(const j of seq){bs[j].classList.add("ok");say(p[j][0]);await sl(Math.max(500,1200-LV*60));bs[j].classList.remove("ok");await sl(150)}q.textContent="🎯 Giliranmu!";lk=false};bs.forEach((b,j)=>b.onclick=()=>{if(lk)return;if(seq[k]==j){tone(700);b.classList.add("ok");setTimeout(()=>b.classList.remove("ok"),200);if(++k==seq.length){lk=true;r++;prog(r/R*100);r==R?done(10,10):setTimeout(play,700)}}else{lk=true;tone(150);b.classList.add("no");setTimeout(()=>done(Math.round(r*10/R),10),700)}});play()}},
+huruf:{i:"🔔",n:"Dengar Huruf",d:"Dengar huruf hijaiyah, pilih yang benar",c:"#e040fb",run(){const q=S(LET).slice(0,10).map(x=>x.split(" ")[0]);rounds(10,i=>{const a=q[i];return{q:`🔊 Huruf apa ini?<br>${sp(a)}`,say:a,a,o:S([a,...S(LET.map(x=>x[0]).filter(x=>x!=a)).slice(0,LV<4?3:5)])}})}},
+gambar:{i:"🖼️",n:"Tebak Gambar",d:"Lihat emoji, pilih kata Arabnya",c:"#40c4ff",run(){const q=S(EM).slice(0,8);rounds(8,i=>{const e=q[i];return{q:`<span style="font-size:4.5rem">${e[0]}</span>`,a:e[1],o:S([e[1],...S(EM.filter(x=>x!=e)).slice(0,wr()+1).map(x=>x[1])])}})}},
+baca:{i:"📖",n:"Baca & Pahami",d:"Baca teks Arab pendek, jawab pertanyaannya",c:"#ffd740",run(){const q=S(RD);rounds(4,i=>{const[t,Q,a,...w]=q[i];return{q:`<div style="font-size:1.6rem;margin-bottom:10px">${t}</div><span style="font-size:1.5rem;color:var(--mint)">${Q}</span>`,a,o:S([a,...w])}},-1)}}
+});
+const SK={quiz:"Membaca",kilat:"Membaca",dengar:"Mendengar",isi:"Membaca",susun:"Menulis",acak:"Menulis",memori:"Membaca",tangkap:"Mendengar • Membaca",bicara:"Berbicara",ketik:"Menulis",dikte:"Mendengar • Menulis",hang:"Menulis",pasang:"Membaca",angka:"Membaca",boss:"Membaca",beda:"Membaca",simon:"Mendengar",huruf:"Mendengar",gambar:"Membaca",baca:"Membaca"};
+function renderG(){$("#games").innerHTML=Object.entries(GM).map(([k,g])=>`<button class="gm" style="--c:${g.c}" onclick="openG('${k}')"><i>${g.i}</i><b>${g.n}</b><span>${g.d}</span><br><em class="tg">${SK[k]}</em><em class="tg">Level ${lv(k)}/10</em></button>`).join("")}renderG();
+(()=>{document.addEventListener("pointermove",e=>{const t=e.target.closest&&e.target.closest(".card,.gm,.L");if(!t)return;const r=t.getBoundingClientRect();t.style.setProperty("--rx",(-((e.clientY-r.top)/r.height-.5)*10)+"deg");t.style.setProperty("--ry",(((e.clientX-r.left)/r.width-.5)*12)+"deg")});document.addEventListener("pointerout",e=>{const t=e.target.closest&&e.target.closest(".card,.gm,.L");if(t){t.style.setProperty("--rx","0deg");t.style.setProperty("--ry","0deg")}});if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;const c=$("#bg"),x=c.getContext("2d"),m={x:-999,y:-999},R=document.documentElement.style;let W,H,P;const rs=()=>{W=c.width=innerWidth;H=c.height=innerHeight;P=Array.from({length:Math.min(80,W/16|0)},()=>({x:Math.random()*W,y:Math.random()*H,vx:Math.random()-.5,vy:Math.random()-.5}))};rs();addEventListener("resize",rs);addEventListener("pointermove",e=>{m.x=e.clientX;m.y=e.clientY;R.setProperty("--mx",m.x+"px");R.setProperty("--my",m.y+"px")});(function f(){x.clearRect(0,0,W,H);for(const a of P){a.x=(a.x+a.vx*.4+W)%W;a.y=(a.y+a.vy*.4+H)%H;x.fillStyle="#7df9ff99";x.fillRect(a.x,a.y,2,2);for(const b of P){const d=Math.hypot(a.x-b.x,a.y-b.y);if(d<110){x.strokeStyle=`rgba(125,249,255,${(1-d/110)*.2})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}if(Math.hypot(a.x-m.x,a.y-m.y)<150){a.x+=(a.x-m.x)*.02;a.y+=(a.y-m.y)*.02}}requestAnimationFrame(f)})()})();
+document.addEventListener("keydown",e=>e.key=="Escape"&&closeG());
+</script></body></html>
